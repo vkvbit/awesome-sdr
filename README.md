@@ -86,6 +86,7 @@ LimeSDR is a full-duplex, highly flexible SDR ideal for advanced applications su
 - [rtlamr](https://github.com/bemasher/rtlamr) - An rtl-sdr receiver for Itron ERT compatible smart meters operating in the 900MHz ISM band.
 - [FT0](https://github.com/EdgeBites/ft0) - Experimental variable-cycle (1–30 s) 4-GFSK amateur digital mode with automatic cycle/phase/frequency detection, no synchronized slot time required, and FT2/FT4/FT8/JS8 receive support.
 - [SkyDial](https://skydialradio.com) - Free web app for listening to public KiwiSDR receivers worldwide from a browser or phone, no account needed.
+- [Shramko Analog FPV Link](https://github.com/AndriiShramko/shramko-analog-fpv-link) - Open decoder for analog 5.8 GHz FM video (NTSC) in Python and C, with five real I/Q recordings to run it on, no radio needed.
 
 ## Tutorials
 
